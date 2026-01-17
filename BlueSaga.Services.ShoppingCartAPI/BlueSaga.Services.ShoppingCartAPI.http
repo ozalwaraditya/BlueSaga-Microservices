@@ -1,0 +1,6 @@
+@BlueSaga.Services.ShoppingCartAPI_HostAddress = http://localhost:5198
+
+GET {{BlueSaga.Services.ShoppingCartAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

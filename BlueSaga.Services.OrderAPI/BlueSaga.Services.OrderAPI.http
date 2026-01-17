@@ -1,0 +1,6 @@
+@BlueSaga.Services.OrderAPI_HostAddress = http://localhost:5106
+
+GET {{BlueSaga.Services.OrderAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

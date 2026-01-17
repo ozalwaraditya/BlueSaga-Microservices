@@ -1,0 +1,6 @@
+@BlueSaga.Services.Notification_HostAddress = http://localhost:5157
+
+GET {{BlueSaga.Services.Notification_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
